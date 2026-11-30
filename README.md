@@ -1,1 +1,1 @@
-This project was made in high school for the IB Computer Science HL Internal Assessment in the 2025-2026 school year. The "InternalAssessmentSubmission" folder has all of the documentation made for the project while the "Match3Game" folder has all of the project files from Eclipse IDE.
+This project was made in high school for the IB Computer Science HL Internal Assessment in the 2025-2026 school year. The "InternalAssessmentSubmission" directory has all of the documentation made for the project. A .jar file of the finished project is in the "Product" directory. 
